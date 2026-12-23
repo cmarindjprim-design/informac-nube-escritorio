@@ -74,6 +74,7 @@ jobs:
         run: |
           git clone --depth 1 --branch ${{ steps.ver.outputs.version }} https://github.com/nextcloud/desktop src
           python branding\aplicar_marca.py src
+          python branding\nombre_empresa.py src
 
       - uses: actions/setup-python@v5
         if: steps.ver.outputs.skip != 'true'
